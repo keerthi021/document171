@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rhobe Lip Balm</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./13style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">Rhobe Lip Balm</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#products">Product</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#cart">Cart</a></li>
+      </ul>
+      <div class="hamburger" onclick="toggleMenu()">☰</div>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home">
+    <div class="home-text">
+      <h1>Welcome to Rhobe</h1>
+      <p>Enhance your natural beauty with our lip balm collection</p>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="video-container">
+      <video autoplay muted loop>
+        <source src="./rrrobe.jpg.mp4" type="video/mp4" />
+        Your browser does not support HTML5 video.
+      </video>
+      <div class="overlay-text">
+        <h2>About Rhobe</h2>
+        <p>Our mission is to create pure, nourishing beauty products that care for your lips with love.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Section -->
+  <section id="products">
+    <h2>Our Products</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="./rrobe1.jpg.jpeg" alt="Lip Balm 1">
+        <h3>HONEY COMB</h3>
+        <p>₹199</p>
+      </div>
+      <div class="product-card">
+        <img src="./rrobe2.jpg.jpeg" alt="Lip Balm 2">
+        <h3>PEACH GLOW</h3>
+        <p>₹210</p>
+      </div>
+      <div class="product-card">
+        <img src="./rrobe3.jpg.jpeg" alt="Lip Balm 3">
+        <h3>CHERRY FRESH</h3>
+        <p>₹180</p>
+      </div>
+      <div class="product-card">
+        <img src="./rrobe4.jpg.jpeg" alt="Lip Balm 4">
+        <h3>CHOCOLATE SUNDAE</h3>
+        <p>₹220</p>
+      </div>
+      <div class="product-card">
+        <img src="./rrobe5.jpg.jpeg" alt="Lip Balm 5">
+        <h3>BERRY SMOOTH</h3>
+        <p>₹200</p>
+      </div>
+      <div class="product-card">
+        <img src="./rrobe6.jpg.jpeg" alt="Lip Balm 6">
+        <h3>COFFEE DREAM</h3>
+        <p>₹230</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required/>
+      <input type="email" placeholder="Your Email" required/>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Rhobe Lip Balm. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
